@@ -1,0 +1,19 @@
+# ORCA Input: Captured Nucleotide (with Tyr80, Tyr123, Arg180)
+# All at 2P8N crystallographic positions
+
+! B3LYP 6-31G*
+! TightSCF
+
+%pal nprocs 16 end
+
+%maxcore 2000
+
+* xyzfile 0 1 captured_ALIGNED_FINAL.xyz
+
+%plots
+  dim1 200
+  dim2 200
+  dim3 200
+  Format Cube
+  ElDens("nucleotide_captured_2p8n.cube");
+end
